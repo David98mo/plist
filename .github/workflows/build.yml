@@ -2,8 +2,10 @@ name: build
 
 on:
   schedule:
-    # دقیقهٔ ۱۷ عمدی است: cronهای «سر ساعت» در GitHub شلوغ‌اند و اجرا عقب می‌افتد
-    - cron: "17 */6 * * *"
+    # دقیقهٔ ۱۷ عمدی است: cronهای «سر ساعت» در GitHub شلوغ‌اند و اجرا عقب می‌افتد.
+    # هر ۳ ساعت (نه ۶): GitHub در عمل فقط ۱ تا ۲ اجرای زمان‌بندی‌شده در روز را انجام داد (G9)؛
+    # اجرای اضافه هزینه‌ای ندارد چون list.json فقط وقتی محتوا عوض شود بازنویسی می‌شود.
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +30,7 @@ jobs:
         run: python3 src/build.py
 
       - name: Sign payload
+        id: sign
         if: steps.build.outputs.changed == 'true'
         env:
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
@@ -40,15 +43,23 @@ jobs:
       # if: always() چون اگر sanity gate فعال شود، build با خطا برمی‌گردد و بدون این،
       # heartbeat نوشته نمی‌شود — یعنی تایمر ۶۰ روزهٔ cron دقیقاً وقتی شروع به شمردن
       # می‌کند که upstreamها خراب‌اند و بیشترین نیاز به زنده ماندن workflow هست.
+      # فقط تاریخ (نه ساعت): برای تایمر ۶۰ روزه یک commit در روز کافی است و cronِ پرتکرارتر
+      # commitهای بی‌محتوا نمی‌سازد.
       - name: Write heartbeat
         if: always()
-        run: date -u +"%Y-%m-%dT%H:%M:%SZ" > heartbeat.txt
+        run: date -u +"%Y-%m-%d" > heartbeat.txt
 
       - name: Commit if changed
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # G3: list.json تازه بدون امضای تازه هرگز منتشر نشود — وگرنه همهٔ کاربران تا تغییر بعدی
+          # «امضا نامعتبر» می‌بینند. heartbeat همچنان commit می‌شود.
+          if [ "${{ steps.build.outputs.changed }}" = "true" ] && [ "${{ steps.sign.outcome }}" != "success" ]; then
+            echo "signing did not succeed — keeping the previous list.json and signature"
+            git checkout -- docs/v1/list.json docs/v1/list.json.sig
+          fi
           git add -A
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "chore: update list $(date -u +%FT%TZ)"

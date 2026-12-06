@@ -1,22 +1,22 @@
 # plist
 
-Aggregated list of public Telegram proxies (MTProto / SOCKS5), rebuilt
-automatically every 6 hours by a GitHub Action.
+Aggregated list of public Telegram proxies (MTProto / WEB / SOCKS5), rebuilt
+automatically every 3 hours by a GitHub Action.
 
 ## What this repo publishes
 
 | File | Purpose |
 |---|---|
-| `docs/list.json` | The payload clients fetch. Schema below. |
-| `docs/list.json.sig` | Detached ECDSA P-256 / SHA-256 signature of `list.json`, base64 (DER encoding). |
-| `heartbeat.txt` | UTC timestamp rewritten on every run. Exists only to keep the scheduled workflow alive; clients must ignore it. |
+| `docs/v1/list.json` | The payload clients fetch. Schema below. |
+| `docs/v1/list.json.sig` | Detached ECDSA P-256 / SHA-256 signature of `list.json`, base64 (DER encoding). |
+| `heartbeat.txt` | UTC date of the last run. Exists only to keep the scheduled workflow alive; clients must ignore it. |
 
 ## Endpoints
 
-- GitHub Pages: `https://David98mo.github.io/plist/list.json`
-- jsDelivr: `https://cdn.jsdelivr.net/gh/David98mo/plist@main/docs/list.json`
-- raw: `https://raw.githubusercontent.com/David98mo/plist/main/docs/list.json`
-- Cloudflare Pages: `https://plist.pages.dev/list.json`
+- raw: `https://raw.githubusercontent.com/david98mo/plist/main/docs/v1/list.json`
+- GitHub Pages: `https://david98mo.github.io/plist/v1/list.json`
+- jsDelivr: `https://cdn.jsdelivr.net/gh/david98mo/plist@main/docs/v1/list.json`
+- Cloudflare Pages: `https://plist-7nm.pages.dev/v1/list.json`
 
 Any one of these may be unreachable from a given network. Clients are expected
 to race all of them and take the first valid response.
@@ -31,10 +31,19 @@ to race all of them and take the first valid response.
   "mirrors": ["https://..."],
   "proxies": [
     { "type": "mtproto", "host": "1.2.3.4", "port": 443, "secret": "ee..." },
-    { "type": "socks5",  "host": "1.2.3.4", "port": 1080 }
+    { "type": "socks5",  "host": "1.2.3.4", "port": 1080 },
+    { "type": "web",     "host": "proxy.example.com", "port": 443, "path": "tg", "secret": "dd…" }
   ]
 }
 ```
+
+`web` entries (Telegram WEB proxies, TDLib 1.8.70+) always use port 443, a domain
+name as host (never an IP), an optional `path`, and a hex secret of 16 bytes or
+17 bytes starting with `dd` (fake-TLS `ee` secrets are not valid for WEB).
+Older clients that do not know the type simply drop those entries.
+
+When the list is over its limit, MTProto and WEB entries are kept first and
+SOCKS5 fills the remainder (`limits.max_socks5` caps SOCKS5 on its own).
 
 Consumers must reject the whole payload if it is larger than 2 MB, is not valid JSON, has a schema_version greater than the one they understand, or is missing proxies. Individual malformed entries should be dropped, not fatal.
 

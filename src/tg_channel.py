@@ -6,7 +6,7 @@ import urllib.request
 POST_RE = re.compile(r'data-post="([^"/]+)/(\d+)"')
 TIME_RE = re.compile(r'datetime="([^"]+)"')
 HREF_RE = re.compile(r'href="([^"]+)"')
-RAW_RE  = re.compile(r'(tg://(?:proxy|socks)\?[^\s"\'<>]+)')
+RAW_RE  = re.compile(r'(tg://(?:proxy|socks|webproxy)\?[^\s"\'<>]+)')
 
 def _valid_secret(s: str) -> bool:
     s = s.strip()
@@ -29,8 +29,16 @@ def parse_proxy_url(u: str):
         kind = (p.netloc or p.path.lstrip('/')).lower()
     elif p.netloc.lower() in ('t.me', 'telegram.me', 'telegram.dog'):
         kind = p.path.strip('/').lower()
-    if kind not in ('proxy', 'socks'):
+    if kind not in ('proxy', 'socks', 'webproxy'):
         return None
+
+    if kind == 'webproxy':
+        # no port (always 443); build.py validates host/path/secret exactly like the app
+        m_srv = re.search(r'(?:^|&)server=([^&#]+)', p.query)
+        m_sec = re.search(r'(?:^|&)secret=([^&#]+)', p.query)
+        if not m_srv or not m_sec:
+            return None
+        return {"type": "web", "host": m_srv.group(1), "secret": m_sec.group(1)}
 
     q = parse_qs(p.query)
     host = (q.get('server') or [''])[0].strip()
@@ -51,7 +59,7 @@ def parse_page(html_text: str, max_age_days: int = 7):
 
     for i, m in enumerate(marks):
         end = marks[i + 1].start() if i + 1 < len(marks) else len(html_text)
-        block, html_text[m.start():end], int(m.group(2))
+        block = html_text[m.start():end]
 
         t = TIME_RE.search(block)
         if t:
