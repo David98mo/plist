@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:01:01Z",
+  "generated_at": "2026-12-19T21:14:57Z",
   "ttl_seconds": 21600,
   "mirrors": [
     "https://david98mo.github.io/plist/v1/list.json",
@@ -65,12 +65,6 @@
     },
     {
       "type": "mtproto",
-      "host": "13.140.199.207",
-      "port": 443,
-      "secret": "ee964afbe47ebabbcdd35fce23aff4208c7777772e676f6f676c652e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "139.162.185.240",
       "port": 443,
       "secret": "ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
@@ -98,6 +92,12 @@
       "host": "146.103.57.52",
       "port": 443,
       "secret": "ee3f3029ccbc44a2e45ed7c195017c1dae617a7572652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "type": "mtproto",
+      "host": "150.241.93.214",
+      "port": 8443,
+      "secret": "ee3e7707f4c18ec5580103dc91e2f5e98c706574726f766963682e7275"
     },
     {
       "type": "mtproto",
@@ -131,6 +131,12 @@
     },
     {
       "type": "mtproto",
+      "host": "154.36.166.182",
+      "port": 55194,
+      "secret": "eecead443f766c16401a3f1b44cdd74a817777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "type": "mtproto",
       "host": "155.133.26.82",
       "port": 443,
       "secret": "ee6bb5d5b77515b3ec4fe6d1c558aa47a9636c6f7564666c6172652e636f6d"
@@ -143,15 +149,15 @@
     },
     {
       "type": "mtproto",
-      "host": "159.195.59.51",
+      "host": "158.220.75.64",
       "port": 443,
-      "secret": "eeec0d71275a60debd49a67b368a793810706574726f766963682e7275"
+      "secret": "ee00112233445566778899aabbccddeeff73332e616d617a6f6e6177732e636f6d"
     },
     {
       "type": "mtproto",
-      "host": "165.245.171.178",
-      "port": 443,
-      "secret": "ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d"
+      "host": "162.55.45.247",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -167,19 +173,13 @@
     },
     {
       "type": "mtproto",
+      "host": "168.119.142.41",
+      "port": 443,
+      "secret": "dd79e7010200010007f0030386e24c3add"
+    },
+    {
+      "type": "mtproto",
       "host": "17.new1.ramkal12.uk",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
-      "host": "172.233.206.160",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
-      "host": "172.233.35.41",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
     },
@@ -203,9 +203,21 @@
     },
     {
       "type": "mtproto",
-      "host": "176.117.107.173",
-      "port": 443,
-      "secret": "ee069ee6b0062433878e00a9b356a549ed6769746875622e636f6d"
+      "host": "176.117.107.219",
+      "port": 8443,
+      "secret": "3480844ce30411360e50000000000000"
+    },
+    {
+      "type": "mtproto",
+      "host": "176.117.107.227",
+      "port": 8443,
+      "secret": "3480844ce30411360e50000000000000"
+    },
+    {
+      "type": "mtproto",
+      "host": "176.117.107.236",
+      "port": 8880,
+      "secret": "eea3ad3a16deb505183991846f3f336e667777772e636c6f7564666c6172652e636f6d"
     },
     {
       "type": "mtproto",
@@ -215,21 +227,27 @@
     },
     {
       "type": "mtproto",
-      "host": "176.117.107.245",
-      "port": 443,
-      "secret": "ee288ee151179dabe4a847239c903f9e557777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "176.117.107.91",
       "port": 443,
       "secret": "dd27729feca8dbcd8008c3fa4f12d92793"
     },
     {
       "type": "mtproto",
+      "host": "176.120.18.203",
+      "port": 443,
+      "secret": "eea81b58c0cf3ac30846d596262f9fffdd7777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "type": "mtproto",
       "host": "176.98.181.232",
       "port": 444,
       "secret": "bbadf65cfea24fd89cdb7a158f04be41"
+    },
+    {
+      "type": "mtproto",
+      "host": "178.104.89.21",
+      "port": 443,
+      "secret": "eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d"
     },
     {
       "type": "mtproto",
@@ -278,12 +296,6 @@
       "host": "188.245.84.53",
       "port": 443,
       "secret": "7HQighJPBNMYVRNB6tdkVw"
-    },
-    {
-      "type": "mtproto",
-      "host": "188.40.68.147",
-      "port": 8443,
-      "secret": "104462821249bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -367,7 +379,7 @@
       "type": "mtproto",
       "host": "194.120.230.40",
       "port": 443,
-      "secret": "dd79e7010200010007f0030386e24c3add"
+      "secret": "3XnnAQIAAQAH8AMDhuJMOt0"
     },
     {
       "type": "mtproto",
@@ -385,7 +397,7 @@
       "type": "mtproto",
       "host": "195.26.26.139",
       "port": 8443,
-      "secret": "srRYDQZbJw3guib4HnX9CTRuY2RuLnlla3RhbmV0LmNvbWZhcmFrYXYuY29tdmFuLm5hanZhLmNvbQAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      "secret": "d35d34d74d75d74d35d35d75d35d34d7"
     },
     {
       "type": "mtproto",
@@ -425,6 +437,12 @@
     },
     {
       "type": "mtproto",
+      "host": "206.71.149.37",
+      "port": 8080,
+      "secret": "dd79e7010200010007f0030386e24c3add"
+    },
+    {
+      "type": "mtproto",
       "host": "207.244.252.171",
       "port": 443,
       "secret": "fe8dcd3f3c21acbd2d4446e2d18ee952"
@@ -461,6 +479,12 @@
     },
     {
       "type": "mtproto",
+      "host": "212.24.100.75",
+      "port": 8080,
+      "secret": "847e320cf906b3a05b170812d38948a1"
+    },
+    {
+      "type": "mtproto",
       "host": "213.155.15.53",
       "port": 44345,
       "secret": "ddd6fe041e8aca550b987d409c8c8e3ae9"
@@ -470,6 +494,12 @@
       "host": "236f1.mmd1.meli-n12.info",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "3.144.37.1",
+      "port": 7891,
+      "secret": "ddf8f3b96d9f797eb13cd9896becd8d28a"
     },
     {
       "type": "mtproto",
@@ -527,6 +557,12 @@
     },
     {
       "type": "mtproto",
+      "host": "38.173.252.232",
+      "port": 443,
+      "secret": "ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
+    },
+    {
+      "type": "mtproto",
       "host": "3etare.co.uk",
       "port": 8443,
       "secret": "79e344818749bd7ac519130220c25d09"
@@ -545,15 +581,15 @@
     },
     {
       "type": "mtproto",
-      "host": "45.132.176.156",
-      "port": 443,
-      "secret": "dd14d581dabfdd09667ee624e660c6e2ce"
+      "host": "45.131.213.52",
+      "port": 500,
+      "secret": "3a6a4503ca7236177748fdf2ad70acad"
     },
     {
       "type": "mtproto",
-      "host": "45.38.249.180",
-      "port": 8443,
-      "secret": "eefec1699902086200f75ff74f0fa0ad947570646174652e6d6963726f736f66742e636f6d"
+      "host": "45.132.176.156",
+      "port": 443,
+      "secret": "dd14d581dabfdd09667ee624e660c6e2ce"
     },
     {
       "type": "mtproto",
@@ -587,9 +623,9 @@
     },
     {
       "type": "mtproto",
-      "host": "46.8.231.59",
+      "host": "4x4.subaru-volga.com",
       "port": 443,
-      "secret": "ee1c895a14370b0fde4afbf6f75ab9db497777772e636c6f7564666c6172652e636f6d"
+      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
     },
     {
       "type": "mtproto",
@@ -608,6 +644,18 @@
       "host": "5.222.105.239",
       "port": 47381,
       "secret": "e7efc030e66ba2424ef4a5ab07f15e04"
+    },
+    {
+      "type": "mtproto",
+      "host": "5.222.109.80",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "5.222.111.234",
+      "port": 44300,
+      "secret": "88e462779949db7ec888130660c40c77"
     },
     {
       "type": "mtproto",
@@ -659,27 +707,21 @@
     },
     {
       "type": "mtproto",
+      "host": "5.222.83.77",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
       "host": "5.222.84.142",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
-      "host": "5.35.32.37",
-      "port": 443,
-      "secret": "eec96a3effde6ac8166c99f2cbbfb59e5973747265616d352e626f7877617463682e7275"
-    },
-    {
-      "type": "mtproto",
       "host": "50.116.37.226",
       "port": 4366,
       "secret": "dd79e344818749bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
-      "host": "51.158.201.123",
-      "port": 443,
-      "secret": "083fe0c452e2407d835537872f097c54"
     },
     {
       "type": "mtproto",
@@ -911,6 +953,12 @@
     },
     {
       "type": "mtproto",
+      "host": "65.109.147.39",
+      "port": 443,
+      "secret": "dd79e7010200010007f0030386e24c3add"
+    },
+    {
+      "type": "mtproto",
       "host": "65.21.227.204",
       "port": 443,
       "secret": "dd79e7010200010007f0030386e24c3add"
@@ -1055,6 +1103,18 @@
     },
     {
       "type": "mtproto",
+      "host": "80.47.31.106",
+      "port": 443,
+      "secret": "ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65"
+    },
+    {
+      "type": "mtproto",
+      "host": "80.47.31.57",
+      "port": 443,
+      "secret": "ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
+    },
+    {
+      "type": "mtproto",
       "host": "82.148.254.66",
       "port": 443,
       "secret": "dd4b6b17517f7df19e2a788208bbdc5b6f"
@@ -1093,7 +1153,7 @@
       "type": "mtproto",
       "host": "85.133.196.11",
       "port": 8443,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
+      "secret": "104462821249bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -1158,6 +1218,12 @@
     {
       "type": "mtproto",
       "host": "85.133.196.65",
+      "port": 8443,
+      "secret": "104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "85.133.196.70",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09"
     },
@@ -1285,7 +1351,7 @@
       "type": "mtproto",
       "host": "85.133.219.40",
       "port": 8443,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
+      "secret": "104462821249bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -1445,6 +1511,12 @@
     },
     {
       "type": "mtproto",
+      "host": "89.169.13.147",
+      "port": 443,
+      "secret": "dd604f8093dd47edaeadefcc67882325e3"
+    },
+    {
+      "type": "mtproto",
       "host": "89.19.217.206",
       "port": 443,
       "secret": "44f63df50ec68c8fa7d7ea1347ef6ea4"
@@ -1454,6 +1526,18 @@
       "host": "89.22.238.176",
       "port": 443,
       "secret": "dd5b0c39b910b34d85004e39e29d7399b7"
+    },
+    {
+      "type": "mtproto",
+      "host": "89.34.219.173",
+      "port": 8443,
+      "secret": "95289ad6fde8e311b3b3e2747d083a9f"
+    },
+    {
+      "type": "mtproto",
+      "host": "91.107.130.215",
+      "port": 443,
+      "secret": "eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376"
     },
     {
       "type": "mtproto",
@@ -1478,6 +1562,12 @@
       "host": "91.107.170.11",
       "port": 8443,
       "secret": "79e344818749bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "91.234.147.101",
+      "port": 443,
+      "secret": "00000000000000000000000000000000"
     },
     {
       "type": "mtproto",
@@ -1508,12 +1598,6 @@
       "host": "91.234.147.63",
       "port": 2020,
       "secret": "00000000000000000000000000000000"
-    },
-    {
-      "type": "mtproto",
-      "host": "91.98.110.59",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -1633,7 +1717,13 @@
       "type": "mtproto",
       "host": "amber.dornavolt.com",
       "port": 8443,
-      "secret": "ee4b0c7ce22fbf78a95e1beee3435aed6a616d6265722e646f726e61766f6c742e636f6d"
+      "secret": "ee3594e6131ded81a08d2db4656f796555616d6265722e646f726e61766f6c742e636f6d"
+    },
+    {
+      "type": "mtproto",
+      "host": "anchorjade.silkgalaxy.click",
+      "port": 8443,
+      "secret": "eec1ab0b1065a44903830154f02147de25616e63686f726a6164652e73696c6b67616c6178792e636c69636b"
     },
     {
       "type": "mtproto",
@@ -1667,9 +1757,15 @@
     },
     {
       "type": "mtproto",
+      "host": "apocalipto.jeyko-max.info",
+      "port": 44300,
+      "secret": "79e344818749bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
       "host": "apple.brenktech.com",
       "port": 8443,
-      "secret": "ee4221a81a2d7e2b542772a118adcd18e96170706c652e6272656e6b746563682e636f6d"
+      "secret": "ee801b67c6a7ac77c031e32ba25b8381006170706c652e6272656e6b746563682e636f6d"
     },
     {
       "type": "mtproto",
@@ -1709,6 +1805,18 @@
     },
     {
       "type": "mtproto",
+      "host": "ashbrook.paperteapot.com",
+      "port": 8443,
+      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a161736862726f6f6b2e7061706572746561706f742e636f6d"
+    },
+    {
+      "type": "mtproto",
+      "host": "ashlake.paperteapot.com",
+      "port": 8443,
+      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a16173686c616b652e7061706572746561706f742e636f6d"
+    },
+    {
+      "type": "mtproto",
       "host": "ashridge.paperteapot.com",
       "port": 8443,
       "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a161736872696467652e7061706572746561706f742e636f6d"
@@ -1723,7 +1831,7 @@
       "type": "mtproto",
       "host": "autumn.dornavolt.com",
       "port": 8443,
-      "secret": "ee4b0c7ce22fbf78a95e1beee3435aed6a617574756d6e2e646f726e61766f6c742e636f6d"
+      "secret": "eeacef3237ee0e341cde2b41542daced31617574756d6e2e646f726e61766f6c742e636f6d"
     },
     {
       "type": "mtproto",
@@ -1771,7 +1879,13 @@
       "type": "mtproto",
       "host": "azure.valencaroast.com",
       "port": 8443,
-      "secret": "ee18d6f7408c9eaba7ad56afaa88c4de0c617a7572652e76616c656e6361726f6173742e636f6d"
+      "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876617a7572652e76616c656e6361726f6173742e636f6d"
+    },
+    {
+      "type": "mtproto",
+      "host": "b-telega.shop",
+      "port": 443,
+      "secret": "ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70"
     },
     {
       "type": "mtproto",
@@ -1835,12 +1949,6 @@
     },
     {
       "type": "mtproto",
-      "host": "berke.wikimoon.sale",
-      "port": 443,
-      "secret": "ee32b920dffb51643028e2f6b878d4eac1646d797765622e636c6f756466726f6e742e6e6574"
-    },
-    {
-      "type": "mtproto",
       "host": "best.proxies.baby",
       "port": 443,
       "secret": "eef51b5a3dd329c0e6057f1944000cf6af7777772e676f6f676c652e636f6d"
@@ -1862,6 +1970,12 @@
       "host": "birch.heronglade.space",
       "port": 443,
       "secret": "ee4b3ecc7b48923619850027d5ea669824706574726f766963682e7275"
+    },
+    {
+      "type": "mtproto",
+      "host": "birchpath.dornavolt.com",
+      "port": 8443,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d6269726368706174682e646f726e61766f6c742e636f6d"
     },
     {
       "type": "mtproto",
@@ -2117,12 +2231,6 @@
     },
     {
       "type": "mtproto",
-      "host": "dh1.masi.ir.he6fhd.ru",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
       "host": "dl.aapks.app",
       "port": 443,
       "secret": "eeb9368cadbd8a756073e33cd2598dbef2646c2e6161706b732e617070"
@@ -2245,13 +2353,7 @@
       "type": "mtproto",
       "host": "embercrystal.valencaroast.com",
       "port": 8443,
-      "secret": "ee375ea1c51c7006b9c3276f31e9f792b2656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
-    },
-    {
-      "type": "mtproto",
-      "host": "eshkal-nadare.vasledada.info",
-      "port": 8443,
-      "secret": "1603010200010001fc030386e24c3add"
+      "secret": "eec8c59c69280e0bb57e5f4e90cbf7c876656d6265726372797374616c2e76616c656e6361726f6173742e636f6d"
     },
     {
       "type": "mtproto",
@@ -2555,12 +2657,6 @@
     },
     {
       "type": "mtproto",
-      "host": "hajmohsen.ertasf.co.uk",
-      "port": 8443,
-      "secret": "dd104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
       "host": "harvest.heronglade.space",
       "port": 443,
       "secret": "ee251f38427f89013b28f9114a754ee704706574726f766963682e7275"
@@ -2594,6 +2690,12 @@
       "host": "hazel.kelpmoor.xyz",
       "port": 8443,
       "secret": "ee786a515d6869b7b08befd1e6e78fe60c6f7a6f6e2e7275"
+    },
+    {
+      "type": "mtproto",
+      "host": "heathbrook.dornavolt.com",
+      "port": 443,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d686561746862726f6f6b2e646f726e61766f6c742e636f6d"
     },
     {
       "type": "mtproto",
@@ -3731,6 +3833,12 @@
     },
     {
       "type": "mtproto",
+      "host": "oaklake.paperteapot.com",
+      "port": 443,
+      "secret": "eea0c4ef5deebda534a084aef9287c01ff6f616b6c616b652e7061706572746561706f742e636f6d"
+    },
+    {
+      "type": "mtproto",
       "host": "oakpath.paperteapot.com",
       "port": 443,
       "secret": "eea0c4ef5deebda534a084aef9287c01ff6f616b706174682e7061706572746561706f742e636f6d"
@@ -3929,9 +4037,15 @@
     },
     {
       "type": "mtproto",
+      "host": "pinelake.paperteapot.com",
+      "port": 443,
+      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e656c616b652e7061706572746561706f742e636f6d"
+    },
+    {
+      "type": "mtproto",
       "host": "pinemeadow.paperteapot.com",
       "port": 443,
-      "secret": "ee51e77f76e5b82ebb521c946110cdd0e670696e656d6561646f772e7061706572746561706f742e636f6d"
+      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d"
     },
     {
       "type": "mtproto",
@@ -4135,7 +4249,7 @@
       "type": "mtproto",
       "host": "reef.kelpmoor.xyz",
       "port": 8443,
-      "secret": "ee98647a841202bfaad8464ac5e6e03a6862726f777365722e79616e6465782e7275"
+      "secret": "eecaf069ca63b45ad53e55bb6d55b45b566f7a6f6e2e7275"
     },
     {
       "type": "mtproto",
@@ -4147,7 +4261,7 @@
       "type": "mtproto",
       "host": "reef.sorrelbay.xyz",
       "port": 8443,
-      "secret": "ee4e2d628a4bc2358ba87e38c8d56f4c77786170692e6f7a6f6e2e7275"
+      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275"
     },
     {
       "type": "mtproto",
@@ -4421,12 +4535,6 @@
     },
     {
       "type": "mtproto",
-      "host": "silver.valencaroast.com",
-      "port": 8443,
-      "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "silverslate.dornavolt.com",
       "port": 8443,
       "secret": "ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d"
@@ -4436,12 +4544,6 @@
       "host": "sio3yd.cactostel.site",
       "port": 443,
       "secret": "dd499ad120c0ea710d3792dbcde033fc61"
-    },
-    {
-      "type": "mtproto",
-      "host": "sitebit.sibtorshi.ir",
-      "port": 2026,
-      "secret": "00000000000000000000000000000000"
     },
     {
       "type": "mtproto",
@@ -4535,12 +4637,6 @@
     },
     {
       "type": "mtproto",
-      "host": "star.valencaroast.com",
-      "port": 8443,
-      "secret": "ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "static.b-telega.shop",
       "port": 443,
       "secret": "ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
@@ -4562,6 +4658,12 @@
       "host": "store.telehelp.one",
       "port": 443,
       "secret": "ee5ef1b37120768dd8440c2cd15a49fe9273746f72652e74656c6568656c702e6f6e65"
+    },
+    {
+      "type": "mtproto",
+      "host": "strait-of-hormuz.ir.bcsadwtgd.info",
+      "port": 7443,
+      "secret": "79e344818749bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -4837,7 +4939,7 @@
       "type": "mtproto",
       "host": "willow.sorrelbay.xyz",
       "port": 443,
-      "secret": "ee98647a841202bfaad8464ac5e6e03a68617669746f2e7275"
+      "secret": "eecaf069ca63b45ad53e55bb6d55b45b56706574726f766963682e7275"
     },
     {
       "type": "mtproto",
@@ -4922,6 +5024,12 @@
       "host": "xn---------------------------------chetori-ugkpercdi.gandhi-kimris-------www.0.ir.fuzqem.ir",
       "port": 6,
       "secret": "ee00000000000000000000000000000000706574726f766963682e7275"
+    },
+    {
+      "type": "mtproto",
+      "host": "yaghoub.leys.safari.ir.igakwvwa.info",
+      "port": 7443,
+      "secret": "79e344818749bd7ac519130220c25d09"
     },
     {
       "type": "mtproto",
@@ -7306,12 +7414,12 @@
     {
       "type": "socks5",
       "host": "104.221.130.90",
-      "port": 20002
+      "port": 20013
     },
     {
       "type": "socks5",
       "host": "104.221.130.90",
-      "port": 20013
+      "port": 20047
     },
     {
       "type": "socks5",
@@ -7321,22 +7429,22 @@
     {
       "type": "socks5",
       "host": "104.221.130.90",
-      "port": 20081
+      "port": 20097
     },
     {
       "type": "socks5",
       "host": "104.221.130.90",
-      "port": 20138
+      "port": 20111
     },
     {
       "type": "socks5",
       "host": "104.221.130.90",
-      "port": 20191
+      "port": 20184
     },
     {
       "type": "socks5",
       "host": "104.221.130.94",
-      "port": 20038
+      "port": 20028
     },
     {
       "type": "socks5",
@@ -7346,12 +7454,17 @@
     {
       "type": "socks5",
       "host": "104.221.130.94",
+      "port": 20087
+    },
+    {
+      "type": "socks5",
+      "host": "104.221.130.94",
       "port": 20148
     },
     {
       "type": "socks5",
       "host": "104.221.130.94",
-      "port": 20193
+      "port": 20211
     },
     {
       "type": "socks5",
@@ -7361,42 +7474,32 @@
     {
       "type": "socks5",
       "host": "104.222.239.114",
-      "port": 20047
+      "port": 20027
     },
     {
       "type": "socks5",
       "host": "104.222.239.114",
-      "port": 20081
+      "port": 20040
     },
     {
       "type": "socks5",
       "host": "104.222.239.114",
-      "port": 20093
+      "port": 20048
     },
     {
       "type": "socks5",
       "host": "104.222.239.114",
-      "port": 20133
+      "port": 20098
     },
     {
       "type": "socks5",
       "host": "104.222.239.114",
-      "port": 20148
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.239.114",
-      "port": 20194
+      "port": 20149
     },
     {
       "type": "socks5",
       "host": "104.222.239.115",
-      "port": 20022
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.239.115",
-      "port": 20024
+      "port": 20019
     },
     {
       "type": "socks5",
@@ -7406,17 +7509,17 @@
     {
       "type": "socks5",
       "host": "104.222.239.115",
+      "port": 20081
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.239.115",
       "port": 20136
     },
     {
       "type": "socks5",
       "host": "104.222.239.115",
-      "port": 20149
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.239.115",
-      "port": 20204
+      "port": 20990
     },
     {
       "type": "socks5",
@@ -7476,27 +7579,22 @@
     {
       "type": "socks5",
       "host": "104.222.239.121",
-      "port": 20067
+      "port": 20106
     },
     {
       "type": "socks5",
       "host": "104.222.239.121",
-      "port": 20073
+      "port": 20155
     },
     {
       "type": "socks5",
       "host": "104.222.239.121",
-      "port": 20075
+      "port": 20171
     },
     {
       "type": "socks5",
       "host": "104.222.239.121",
-      "port": 20083
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.239.121",
-      "port": 20119
+      "port": 20189
     },
     {
       "type": "socks5",
@@ -7556,12 +7654,12 @@
     {
       "type": "socks5",
       "host": "104.222.242.131",
-      "port": 20047
+      "port": 20012
     },
     {
       "type": "socks5",
       "host": "104.222.242.131",
-      "port": 20083
+      "port": 20047
     },
     {
       "type": "socks5",
@@ -7571,47 +7669,42 @@
     {
       "type": "socks5",
       "host": "104.222.242.131",
-      "port": 20147
+      "port": 20119
     },
     {
       "type": "socks5",
       "host": "104.222.242.131",
-      "port": 20184
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.242.131",
-      "port": 20193
+      "port": 20127
     },
     {
       "type": "socks5",
       "host": "104.222.242.132",
-      "port": 20027
+      "port": 20036
     },
     {
       "type": "socks5",
       "host": "104.222.242.132",
-      "port": 20038
+      "port": 20055
     },
     {
       "type": "socks5",
       "host": "104.222.242.132",
-      "port": 20083
+      "port": 20089
     },
     {
       "type": "socks5",
       "host": "104.222.242.132",
-      "port": 20122
+      "port": 20124
     },
     {
       "type": "socks5",
       "host": "104.222.242.132",
-      "port": 20184
+      "port": 20189
     },
     {
       "type": "socks5",
       "host": "104.222.242.132",
-      "port": 20207
+      "port": 20990
     },
     {
       "type": "socks5",
@@ -7621,27 +7714,22 @@
     {
       "type": "socks5",
       "host": "104.222.242.134",
-      "port": 20036
+      "port": 20171
     },
     {
       "type": "socks5",
       "host": "104.222.242.134",
-      "port": 20040
+      "port": 20187
     },
     {
       "type": "socks5",
       "host": "104.222.242.134",
-      "port": 20055
+      "port": 20204
     },
     {
       "type": "socks5",
       "host": "104.222.242.134",
-      "port": 20083
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.242.134",
-      "port": 20111
+      "port": 20206
     },
     {
       "type": "socks5",
@@ -7656,7 +7744,12 @@
     {
       "type": "socks5",
       "host": "104.222.242.137",
-      "port": 20043
+      "port": 20002
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.242.137",
+      "port": 20025
     },
     {
       "type": "socks5",
@@ -7666,7 +7759,7 @@
     {
       "type": "socks5",
       "host": "104.222.242.137",
-      "port": 20083
+      "port": 20184
     },
     {
       "type": "socks5",
@@ -7676,12 +7769,7 @@
     {
       "type": "socks5",
       "host": "104.222.242.137",
-      "port": 20204
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.242.137",
-      "port": 20211
+      "port": 20200
     },
     {
       "type": "socks5",
@@ -7696,7 +7784,7 @@
     {
       "type": "socks5",
       "host": "104.222.242.139",
-      "port": 20049
+      "port": 20043
     },
     {
       "type": "socks5",
@@ -7706,7 +7794,7 @@
     {
       "type": "socks5",
       "host": "104.222.242.139",
-      "port": 20159
+      "port": 20187
     },
     {
       "type": "socks5",
@@ -7766,7 +7854,7 @@
     {
       "type": "socks5",
       "host": "104.222.245.101",
-      "port": 20122
+      "port": 20109
     },
     {
       "type": "socks5",
@@ -7776,42 +7864,37 @@
     {
       "type": "socks5",
       "host": "104.222.245.101",
-      "port": 20124
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.245.101",
       "port": 20136
     },
     {
       "type": "socks5",
       "host": "104.222.245.104",
-      "port": 20005
+      "port": 20003
     },
     {
       "type": "socks5",
       "host": "104.222.245.104",
-      "port": 20019
+      "port": 20055
     },
     {
       "type": "socks5",
       "host": "104.222.245.104",
-      "port": 20036
+      "port": 20084
     },
     {
       "type": "socks5",
       "host": "104.222.245.104",
-      "port": 20083
+      "port": 20109
     },
     {
       "type": "socks5",
       "host": "104.222.245.104",
-      "port": 20167
+      "port": 20127
     },
     {
       "type": "socks5",
       "host": "104.222.245.104",
-      "port": 20184
+      "port": 20185
     },
     {
       "type": "socks5",
@@ -7825,6 +7908,21 @@
     },
     {
       "type": "socks5",
+      "host": "104.222.245.105",
+      "port": 20209
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.245.106",
+      "port": 20004
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.245.106",
+      "port": 20050
+    },
+    {
+      "type": "socks5",
       "host": "104.222.245.106",
       "port": 20078
     },
@@ -7835,18 +7933,8 @@
     },
     {
       "type": "socks5",
-      "host": "104.222.245.106",
-      "port": 20129
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.245.106",
-      "port": 20200
-    },
-    {
-      "type": "socks5",
       "host": "104.222.245.107",
-      "port": 20057
+      "port": 20025
     },
     {
       "type": "socks5",
@@ -7856,7 +7944,12 @@
     {
       "type": "socks5",
       "host": "104.222.245.107",
-      "port": 20129
+      "port": 20119
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.245.107",
+      "port": 20124
     },
     {
       "type": "socks5",
@@ -7866,42 +7959,42 @@
     {
       "type": "socks5",
       "host": "104.222.245.109",
-      "port": 20000
+      "port": 20040
     },
     {
       "type": "socks5",
       "host": "104.222.245.109",
-      "port": 20043
+      "port": 20081
     },
     {
       "type": "socks5",
       "host": "104.222.245.109",
-      "port": 20047
+      "port": 20106
     },
     {
       "type": "socks5",
       "host": "104.222.245.109",
-      "port": 20063
+      "port": 20147
     },
     {
       "type": "socks5",
       "host": "104.222.245.109",
-      "port": 20141
-    },
-    {
-      "type": "socks5",
-      "host": "104.222.245.109",
-      "port": 20207
+      "port": 20167
     },
     {
       "type": "socks5",
       "host": "104.222.247.147",
-      "port": 20023
+      "port": 20013
     },
     {
       "type": "socks5",
       "host": "104.222.247.147",
       "port": 20036
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.247.147",
+      "port": 20141
     },
     {
       "type": "socks5",
@@ -7965,6 +8058,11 @@
     },
     {
       "type": "socks5",
+      "host": "104.222.247.155",
+      "port": 20207
+    },
+    {
+      "type": "socks5",
       "host": "104.222.247.156",
       "port": 20003
     },
@@ -7977,6 +8075,11 @@
       "type": "socks5",
       "host": "104.222.247.156",
       "port": 20081
+    },
+    {
+      "type": "socks5",
+      "host": "104.222.247.157",
+      "port": 20169
     },
     {
       "type": "socks5",
@@ -9047,16 +9150,6 @@
       "type": "socks5",
       "host": "111.119.162.248",
       "port": 10932
-    },
-    {
-      "type": "socks5",
-      "host": "111.119.162.248",
-      "port": 10971
-    },
-    {
-      "type": "socks5",
-      "host": "111.119.162.248",
-      "port": 10976
     },
     {
       "type": "socks5",
@@ -10421,11 +10514,6 @@
     {
       "type": "socks5",
       "host": "120.133.82.62",
-      "port": 44037
-    },
-    {
-      "type": "socks5",
-      "host": "120.133.82.62",
       "port": 44067
     },
     {
@@ -10661,6 +10749,11 @@
     {
       "type": "socks5",
       "host": "123.253.63.103",
+      "port": 1124
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.103",
       "port": 1187
     },
     {
@@ -10672,11 +10765,6 @@
       "type": "socks5",
       "host": "123.253.63.104",
       "port": 1203
-    },
-    {
-      "type": "socks5",
-      "host": "123.253.63.104",
-      "port": 1205
     },
     {
       "type": "socks5",
@@ -10801,6 +10889,16 @@
     {
       "type": "socks5",
       "host": "123.253.63.153",
+      "port": 1142
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.153",
+      "port": 1159
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.153",
       "port": 1230
     },
     {
@@ -10815,23 +10913,13 @@
     },
     {
       "type": "socks5",
-      "host": "123.253.63.153",
-      "port": 1329
-    },
-    {
-      "type": "socks5",
       "host": "123.253.63.155",
       "port": 1095
     },
     {
       "type": "socks5",
       "host": "123.253.63.155",
-      "port": 1205
-    },
-    {
-      "type": "socks5",
-      "host": "123.253.63.155",
-      "port": 1224
+      "port": 1138
     },
     {
       "type": "socks5",
@@ -10852,6 +10940,16 @@
       "type": "socks5",
       "host": "123.253.63.158",
       "port": 1261
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.158",
+      "port": 1285
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.158",
+      "port": 1328
     },
     {
       "type": "socks5",
@@ -10876,17 +10974,12 @@
     {
       "type": "socks5",
       "host": "123.253.63.177",
-      "port": 1082
+      "port": 1148
     },
     {
       "type": "socks5",
       "host": "123.253.63.177",
       "port": 1181
-    },
-    {
-      "type": "socks5",
-      "host": "123.253.63.177",
-      "port": 1257
     },
     {
       "type": "socks5",
@@ -10961,6 +11054,11 @@
     {
       "type": "socks5",
       "host": "123.253.63.212",
+      "port": 1080
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.212",
       "port": 1081
     },
     {
@@ -10972,6 +11070,11 @@
       "type": "socks5",
       "host": "123.253.63.212",
       "port": 1283
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.212",
+      "port": 1287
     },
     {
       "type": "socks5",
@@ -11036,7 +11139,7 @@
     {
       "type": "socks5",
       "host": "123.253.63.235",
-      "port": 1085
+      "port": 1128
     },
     {
       "type": "socks5",
@@ -11052,6 +11155,11 @@
       "type": "socks5",
       "host": "123.253.63.238",
       "port": 1132
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.238",
+      "port": 1213
     },
     {
       "type": "socks5",
@@ -11081,7 +11189,7 @@
     {
       "type": "socks5",
       "host": "123.253.63.251",
-      "port": 1116
+      "port": 1200
     },
     {
       "type": "socks5",
@@ -11132,11 +11240,6 @@
       "type": "socks5",
       "host": "123.253.63.35",
       "port": 1197
-    },
-    {
-      "type": "socks5",
-      "host": "123.253.63.35",
-      "port": 1204
     },
     {
       "type": "socks5",
@@ -11311,12 +11414,12 @@
     {
       "type": "socks5",
       "host": "123.253.63.7",
-      "port": 1241
+      "port": 1111
     },
     {
       "type": "socks5",
       "host": "123.253.63.7",
-      "port": 1256
+      "port": 1241
     },
     {
       "type": "socks5",
@@ -11327,6 +11430,11 @@
       "type": "socks5",
       "host": "123.253.63.76",
       "port": 1092
+    },
+    {
+      "type": "socks5",
+      "host": "123.253.63.76",
+      "port": 1108
     },
     {
       "type": "socks5",
@@ -11710,11 +11818,6 @@
     },
     {
       "type": "socks5",
-      "host": "129.203.131.251",
-      "port": 55555
-    },
-    {
-      "type": "socks5",
       "host": "129.205.198.122",
       "port": 1080
     },
@@ -11781,6 +11884,11 @@
     {
       "type": "socks5",
       "host": "129.222.104.48",
+      "port": 1080
+    },
+    {
+      "type": "socks5",
+      "host": "129.222.104.51",
       "port": 1080
     },
     {
@@ -13306,6 +13414,11 @@
     {
       "type": "socks5",
       "host": "144.168.111.211",
+      "port": 20024
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.111.211",
       "port": 20126
     },
     {
@@ -13316,32 +13429,32 @@
     {
       "type": "socks5",
       "host": "144.168.111.215",
-      "port": 20062
+      "port": 20028
     },
     {
       "type": "socks5",
       "host": "144.168.111.215",
-      "port": 20141
+      "port": 20030
     },
     {
       "type": "socks5",
       "host": "144.168.111.215",
-      "port": 20183
+      "port": 20152
     },
     {
       "type": "socks5",
       "host": "144.168.111.215",
-      "port": 20200
+      "port": 20167
     },
     {
       "type": "socks5",
       "host": "144.168.111.215",
-      "port": 20201
+      "port": 20171
     },
     {
       "type": "socks5",
       "host": "144.168.111.215",
-      "port": 20204
+      "port": 20173
     },
     {
       "type": "socks5",
@@ -13391,167 +13504,157 @@
     {
       "type": "socks5",
       "host": "144.168.115.219",
-      "port": 20074
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.115.219",
-      "port": 20089
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.115.219",
-      "port": 20100
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.115.219",
-      "port": 20127
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.115.219",
-      "port": 20133
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.115.219",
-      "port": 20204
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.11",
-      "port": 20000
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.11",
-      "port": 20002
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.11",
-      "port": 20021
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.11",
-      "port": 20147
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.11",
-      "port": 20155
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.5",
-      "port": 20000
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.5",
-      "port": 20067
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.5",
-      "port": 20083
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.5",
-      "port": 20084
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.5",
-      "port": 20131
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.5",
-      "port": 20144
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.8",
-      "port": 20002
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.8",
-      "port": 20014
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.8",
-      "port": 20021
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.118.8",
-      "port": 20183
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.131",
-      "port": 20000
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.131",
-      "port": 20003
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.131",
-      "port": 20047
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.131",
-      "port": 20050
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.131",
-      "port": 20079
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.131",
-      "port": 20127
-    },
-    {
-      "type": "socks5",
-      "host": "144.168.125.135",
       "port": 20019
     },
     {
       "type": "socks5",
-      "host": "144.168.125.135",
-      "port": 20055
+      "host": "144.168.115.219",
+      "port": 20129
     },
     {
       "type": "socks5",
-      "host": "144.168.125.135",
-      "port": 20136
+      "host": "144.168.115.219",
+      "port": 20147
     },
     {
       "type": "socks5",
-      "host": "144.168.125.135",
-      "port": 20138
+      "host": "144.168.115.219",
+      "port": 20149
     },
     {
       "type": "socks5",
-      "host": "144.168.125.135",
+      "host": "144.168.115.219",
+      "port": 20152
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.115.219",
       "port": 20183
     },
     {
       "type": "socks5",
+      "host": "144.168.118.11",
+      "port": 20021
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.11",
+      "port": 20058
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.11",
+      "port": 20141
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.11",
+      "port": 20152
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.11",
+      "port": 20171
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.5",
+      "port": 20024
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.5",
+      "port": 20123
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.5",
+      "port": 20127
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.5",
+      "port": 20141
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.5",
+      "port": 20167
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.8",
+      "port": 20002
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.8",
+      "port": 20005
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.8",
+      "port": 20183
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.8",
+      "port": 20191
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.118.8",
+      "port": 20204
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.131",
+      "port": 20057
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.131",
+      "port": 20075
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.131",
+      "port": 20087
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.131",
+      "port": 20163
+    },
+    {
+      "type": "socks5",
       "host": "144.168.125.135",
-      "port": 20990
+      "port": 20000
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.135",
+      "port": 20036
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.135",
+      "port": 20080
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.135",
+      "port": 20084
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.135",
+      "port": 20169
+    },
+    {
+      "type": "socks5",
+      "host": "144.168.125.135",
+      "port": 20189
     },
     {
       "type": "socks5",
@@ -13701,12 +13804,27 @@
     {
       "type": "socks5",
       "host": "144.24.72.155",
-      "port": 20209
+      "port": 20211
+    },
+    {
+      "type": "socks5",
+      "host": "144.24.72.155",
+      "port": 20230
+    },
+    {
+      "type": "socks5",
+      "host": "144.24.72.155",
+      "port": 20326
     },
     {
       "type": "socks5",
       "host": "144.24.72.155",
       "port": 20380
+    },
+    {
+      "type": "socks5",
+      "host": "144.24.72.155",
+      "port": 20396
     },
     {
       "type": "socks5",
@@ -13831,12 +13949,17 @@
     {
       "type": "socks5",
       "host": "145.220.227.13",
+      "port": 1080
+    },
+    {
+      "type": "socks5",
+      "host": "145.220.227.13",
       "port": 1081
     },
     {
       "type": "socks5",
       "host": "145.220.227.13",
-      "port": 3128
+      "port": 8080
     },
     {
       "type": "socks5",
@@ -13907,6 +14030,16 @@
       "type": "socks5",
       "host": "145.220.227.18",
       "port": 1080
+    },
+    {
+      "type": "socks5",
+      "host": "145.220.227.18",
+      "port": 1081
+    },
+    {
+      "type": "socks5",
+      "host": "145.220.227.18",
+      "port": 8080
     },
     {
       "type": "socks5",
@@ -14001,6 +14134,11 @@
     {
       "type": "socks5",
       "host": "145.220.227.23",
+      "port": 3128
+    },
+    {
+      "type": "socks5",
+      "host": "145.220.227.23",
       "port": 8080
     },
     {
@@ -14057,16 +14195,6 @@
       "type": "socks5",
       "host": "145.220.227.38",
       "port": 1080
-    },
-    {
-      "type": "socks5",
-      "host": "145.220.227.38",
-      "port": 1081
-    },
-    {
-      "type": "socks5",
-      "host": "145.220.227.38",
-      "port": 8080
     },
     {
       "type": "socks5",
@@ -14932,26 +15060,6 @@
       "type": "socks5",
       "host": "154.17.9.96",
       "port": 3096
-    },
-    {
-      "type": "socks5",
-      "host": "154.201.71.12",
-      "port": 2080
-    },
-    {
-      "type": "socks5",
-      "host": "154.201.94.205",
-      "port": 1080
-    },
-    {
-      "type": "socks5",
-      "host": "154.205.136.198",
-      "port": 1080
-    },
-    {
-      "type": "socks5",
-      "host": "154.208.58.97",
-      "port": 1081
     },
     {
       "type": "web",
