@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T13:12:02Z",
+  "generated_at": "2026-12-27T19:44:07Z",
   "ttl_seconds": 21600,
   "mirrors": [
     "https://david98mo.github.io/plist/v1/list.json",
@@ -143,7 +143,25 @@
     },
     {
       "type": "mtproto",
+      "host": "138.199.196.8",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
       "host": "138.199.197.42",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "138.199.216.233",
+      "port": 8443,
+      "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "138.199.220.230",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
     },
@@ -641,6 +659,18 @@
     },
     {
       "type": "mtproto",
+      "host": "4x4.subaru-volga.com",
+      "port": 443,
+      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+    },
+    {
+      "type": "mtproto",
+      "host": "5-222-160-76.nip.io",
+      "port": 443,
+      "secret": "eecb611365899bff3c03047be9d167394d352d3232322d3136302d37362e6e69702e696f"
+    },
+    {
+      "type": "mtproto",
       "host": "5.222.195.110",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
@@ -1121,12 +1151,6 @@
     },
     {
       "type": "mtproto",
-      "host": "62.60.223.10",
-      "port": 8080,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
-    },
-    {
-      "type": "mtproto",
       "host": "62.60.223.105",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09"
@@ -1136,12 +1160,6 @@
       "host": "62.60.223.125",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
-      "host": "62.60.223.15",
-      "port": 8080,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
     },
     {
       "type": "mtproto",
@@ -1163,18 +1181,6 @@
     },
     {
       "type": "mtproto",
-      "host": "62.60.223.45",
-      "port": 8080,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
-    },
-    {
-      "type": "mtproto",
-      "host": "62.60.223.50",
-      "port": 8080,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
-    },
-    {
-      "type": "mtproto",
       "host": "62.60.223.55",
       "port": 8080,
       "secret": "EERighJJvXrFGRMCIMJdCQ"
@@ -1190,6 +1196,12 @@
       "host": "62.60.223.70",
       "port": 8080,
       "secret": "104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "62.60.223.75",
+      "port": 8443,
+      "secret": "EERighJJvXrFGRMCIMJdCQ"
     },
     {
       "type": "mtproto",
@@ -1589,6 +1601,12 @@
     },
     {
       "type": "mtproto",
+      "host": "85.133.219.113",
+      "port": 8443,
+      "secret": "EERighJJvXrFGRMCIMJdCQ"
+    },
+    {
+      "type": "mtproto",
       "host": "85.133.219.120",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09"
@@ -1652,12 +1670,6 @@
       "host": "85.133.219.45",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09"
-    },
-    {
-      "type": "mtproto",
-      "host": "85.133.219.47",
-      "port": 8443,
-      "secret": "EERighJJvXrFGRMCIMJdCQ"
     },
     {
       "type": "mtproto",
@@ -2189,12 +2201,6 @@
     },
     {
       "type": "mtproto",
-      "host": "baypath.valencaroast.com",
-      "port": 8443,
-      "secret": "ee65a5f91b1f1764efca6f3eac760863b3626179706174682e76616c656e6361726f6173742e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "baysail.sorrelbay.xyz",
       "port": 443,
       "secret": "eeb7e968928916916a7bed06e219ce8126706574726f766963682e7275"
@@ -2341,7 +2347,7 @@
       "type": "mtproto",
       "host": "buns.lanternloaf.com",
       "port": 8443,
-      "secret": "eeed47998307d0b3589b768b4ffe92dbe16865617468706174682e646f726e61766f6c742e636f6d"
+      "secret": "eecc5c5544409adbfdf37526765fca0ded6865617468706174682e646f726e61766f6c742e636f6d"
     },
     {
       "type": "mtproto",
@@ -2353,7 +2359,7 @@
       "type": "mtproto",
       "host": "cakes.cedarbakes.com",
       "port": 8443,
-      "secret": "eee27cc73b40e9b84ce04d86e61cd6dfb56f616b2e74617276656e6c6f6769632e636f6d"
+      "secret": "eedbd5bef60e6d051f2b71cc546fa82ed06f616b2e74617276656e6c6f6769632e636f6d"
     },
     {
       "type": "mtproto",
@@ -2503,7 +2509,7 @@
       "type": "mtproto",
       "host": "crust.lanternloaf.com",
       "port": 8443,
-      "secret": "ee30cf18da9122e68f7a2c44d8fe1bd46f6865617468706174682e646f726e61766f6c742e636f6d"
+      "secret": "ee56d224a04ab7821c408b911fe9905ece6865617468706174682e646f726e61766f6c742e636f6d"
     },
     {
       "type": "mtproto",
@@ -2606,6 +2612,12 @@
       "host": "duneapple.jlpokcu-6e3-cmc.ink",
       "port": 8443,
       "secret": "ee65980e35c184863cfe7fdc365a74a26264756e656170706c652e6a6c706f6b63752d3665332d636d632e696e6b"
+    },
+    {
+      "type": "mtproto",
+      "host": "e3fand.fesgheli.co.uk",
+      "port": 8443,
+      "secret": "eeNEgYdJvXrFGRMCIMJdCQ"
     },
     {
       "type": "mtproto",
@@ -2845,7 +2857,7 @@
       "type": "mtproto",
       "host": "harvest.quincebarn.com",
       "port": 8443,
-      "secret": "ee0341e96625c8988c5f1f984dc7a966c972697665722e6b657374726f627974652e636f6d"
+      "secret": "ee906edd65b59fa18ee8618b51ffa7e7ae72697665722e6b657374726f627974652e636f6d"
     },
     {
       "type": "mtproto",
@@ -3347,12 +3359,6 @@
     },
     {
       "type": "mtproto",
-      "host": "mistridge.valencaroast.com",
-      "port": 8443,
-      "secret": "ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "mmd.mci.abrdns.com",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
@@ -3473,12 +3479,6 @@
     },
     {
       "type": "mtproto",
-      "host": "n25dfae.lumenpost.top",
-      "port": 443,
-      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
-    },
-    {
-      "type": "mtproto",
       "host": "n28f52a.tidalcache.uk",
       "port": 443,
       "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e756b"
@@ -3527,9 +3527,27 @@
     },
     {
       "type": "mtproto",
+      "host": "n44f653.lumenpost.top",
+      "port": 443,
+      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
+    },
+    {
+      "type": "mtproto",
+      "host": "n4e20cd.lumenpost.top",
+      "port": 443,
+      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
+    },
+    {
+      "type": "mtproto",
       "host": "n56f002.tidalcache.uk",
       "port": 443,
       "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e756b"
+    },
+    {
+      "type": "mtproto",
+      "host": "n578006.tidalcache.com",
+      "port": 443,
+      "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
     },
     {
       "type": "mtproto",
@@ -3572,6 +3590,12 @@
       "host": "n6f69ac.tidalcache.uk",
       "port": 443,
       "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e756b"
+    },
+    {
+      "type": "mtproto",
+      "host": "n739180.lumenpost.top",
+      "port": 443,
+      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
     },
     {
       "type": "mtproto",
@@ -3689,12 +3713,6 @@
     },
     {
       "type": "mtproto",
-      "host": "naee566.lumenpost.top",
-      "port": 443,
-      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
-    },
-    {
-      "type": "mtproto",
       "host": "naz6ggar.ir.meli-n13.info",
       "port": 8443,
       "secret": "104462821249bd7ac519130220c25d09"
@@ -3770,12 +3788,6 @@
       "host": "nf239b1.tidalcache.com",
       "port": 443,
       "secret": "ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
-    },
-    {
-      "type": "mtproto",
-      "host": "nf4584e.lumenpost.top",
-      "port": 443,
-      "secret": "ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
     },
     {
       "type": "mtproto",
@@ -3889,7 +3901,7 @@
       "type": "mtproto",
       "host": "orchard.quincebarn.com",
       "port": 8443,
-      "secret": "ee30cf18da9122e68f7a2c44d8fe1bd46f72697665722e6b657374726f627974652e636f6d"
+      "secret": "ee2ca8e7cd6d9a3f7e51c619abe9c38d3a72697665722e6b657374726f627974652e636f6d"
     },
     {
       "type": "mtproto",
@@ -4229,12 +4241,6 @@
     },
     {
       "type": "mtproto",
-      "host": "river.tarvenlogic.com",
-      "port": 443,
-      "secret": "eef08e0e16ccedd775e13f9049d8ce27e272697665722e74617276656e6c6f6769632e636f6d"
-    },
-    {
-      "type": "mtproto",
       "host": "robin.sorrelbay.xyz",
       "port": 443,
       "secret": "ee4de8688eb87423566f7282cf0fa95452706574726f766963682e7275"
@@ -4472,6 +4478,12 @@
       "host": "tassian.goooalir.co.uk",
       "port": 8443,
       "secret": "dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "type": "mtproto",
+      "host": "teledomen.lol",
+      "port": 443,
+      "secret": "ee47865459ee8e60d17b7374b5c7b53d0874656c65646f6d656e2e6c6f6c"
     },
     {
       "type": "mtproto",
@@ -4718,6 +4730,12 @@
       "host": "xxxxxxxxxxxxxx.top",
       "port": 443,
       "secret": "ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70"
+    },
+    {
+      "type": "mtproto",
+      "host": "xyq5795.nordpixel.xyz",
+      "port": 443,
+      "secret": "ee6ada8e6242eb174aa1ae6dfea69d9ab474656c65646f6d656e2e6c6f6c"
     },
     {
       "type": "mtproto",
@@ -5481,6 +5499,11 @@
     },
     {
       "type": "socks5",
+      "host": "102.69.240.22",
+      "port": 1080
+    },
+    {
+      "type": "socks5",
       "host": "103.100.158.115",
       "port": 10809
     },
@@ -5558,6 +5581,11 @@
       "type": "socks5",
       "host": "103.115.20.99",
       "port": 8199
+    },
+    {
+      "type": "socks5",
+      "host": "103.116.245.215",
+      "port": 40000
     },
     {
       "type": "socks5",
@@ -14701,6 +14729,21 @@
     },
     {
       "type": "socks5",
+      "host": "149.129.255.179",
+      "port": 1081
+    },
+    {
+      "type": "socks5",
+      "host": "149.129.255.179",
+      "port": 2020
+    },
+    {
+      "type": "socks5",
+      "host": "149.129.255.179",
+      "port": 5000
+    },
+    {
+      "type": "socks5",
       "host": "149.210.44.175",
       "port": 1080
     },
@@ -14723,31 +14766,6 @@
       "type": "socks5",
       "host": "149.248.201.109",
       "port": 9000
-    },
-    {
-      "type": "socks5",
-      "host": "149.248.21.106",
-      "port": 8080
-    },
-    {
-      "type": "socks5",
-      "host": "149.248.21.148",
-      "port": 1080
-    },
-    {
-      "type": "socks5",
-      "host": "149.248.213.249",
-      "port": 9000
-    },
-    {
-      "type": "socks5",
-      "host": "149.28.183.231",
-      "port": 5000
-    },
-    {
-      "type": "socks5",
-      "host": "149.28.195.13",
-      "port": 32768
     },
     {
       "type": "web",
@@ -14814,6 +14832,12 @@
       "host": "reef.suslik-cloud.com",
       "port": 443,
       "secret": "dd2e987e99c2d517e45619b80b1550d8c5"
+    },
+    {
+      "type": "web",
+      "host": "rko2019.nordpixel.xyz",
+      "port": 443,
+      "secret": "dda05b647bdd72998f30a8404846844b9a"
     },
     {
       "type": "web",
